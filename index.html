@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Simplify 3 - Addon Maker</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+    <link rel="stylesheet" href="style.css"> <!-- Menghubungkan ke CSS eksternal -->
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1 class="text-center">Simplify 3</h1>
+        </header>
+
+        <section id="form-section">
+            <div id="errorMessage" style="color: red; margin-bottom: 10px;"></div>
+
+            <form id="addonForm">
+                <fieldset>
+                    <legend>Catatan untuk Template JSON:</legend>
+
+                    <div class="hint-text" id="hintText">
+                        <p><strong>id:</strong> Identifier untuk block</p>
+                        <p><strong>Format Block:</strong> <em>geometry - texture/block - group - category - collision (default/food/custom) - render_method (a/o) - light_emission (0-15) - type block (basic, push_0, push_1, vertical_connected, vertical_connected_full, horizontal_connected, horizontal_connected_full, interactive)</em></p>
+                    </div>
+                    
+
+                    <textarea id="notes" name="notes" rows="8" placeholder="Masukkan catatan di sini..." required></textarea>
+                    <button type="submit" class="btn" aria-label="Submit Addon Form">Submit</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="output-section">
+            <div class="output-group">
+                <div id="langOutput" class="output-container"></div>
+                <button id="copyLangButton" class="btn" aria-label="Copy .lang file">Copy .lang</button>
+            </div>
+        
+            <div class="output-group">
+                <div id="terrainOutput" class="output-container"></div>
+                <button id="copyTerrainButton" class="btn" aria-label="Copy terrain_texture.json">Copy terrain_texture.json</button>
+            </div>
+        </section>        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

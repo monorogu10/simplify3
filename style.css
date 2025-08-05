@@ -1,0 +1,147 @@
+/* Variabel CSS untuk memudahkan pengaturan tema */
+:root {
+    --bg-color: #1e1e1e;
+    --text-color: #d4d4d4;
+    --input-bg-color: #2d2d2d;
+    --input-border-color: #555;
+    --focus-border-color: #007bff;
+    --btn-bg-color: #007bff;
+    --btn-hover-bg-color: #0056b3;
+    --hint-bg-color: #333;
+    --hint-border-color: #007bff;
+}
+
+/* Reset margin dan padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--bg-color); /* Latar belakang gelap */
+    color: var(--text-color); /* Warna teks yang terang */
+    line-height: 1.6;
+}
+
+/* Kontainer */
+.container {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 20px 40px; /* Tambahkan padding untuk ruang */
+    background-color: #252526; /* Background container lebih terang */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Elemen Form */
+input, textarea {
+    display: block;
+    width: 100%;
+    background-color: var(--input-bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--input-border-color);
+    padding: 10px;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+textarea {
+    resize: vertical;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Fokus pada input dan textarea */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--focus-border-color);
+}
+
+/* Tombol */
+.btn {
+    padding: 12px 20px;
+    background-color: var(--btn-bg-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    text-decoration: none;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover-bg-color);
+}
+
+/* Output Section */
+#output-section {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.output-group {
+    flex: 1 1 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    .output-group {
+        flex: 1; /* Mengizinkan elemen berkembang */
+    }
+}
+
+.output-container {
+    background-color: var(--input-bg-color);
+    padding: 20px;
+    border-radius: 4px;
+    color: var(--text-color);
+    border: 1px solid var(--input-border-color);
+    margin-bottom: 10px;
+    flex: 1;
+}
+
+/* Penyesuaian tombol dalam output-group */
+.output-group .btn {
+    align-self: flex-end;
+    width: auto;
+}
+
+/* Teks hint */
+.hint-text {
+    background-color: var(--hint-bg-color);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--hint-border-color);
+    color: var(--text-color);
+    border-radius: 4px;
+}
+
+/* Heading */
+h1, h2 {
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Media Query untuk Responsivitas */
+@media (max-width: 768px) {
+    .btn {
+        font-size: 14px;
+    }
+}
